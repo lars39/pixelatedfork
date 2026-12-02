@@ -20,8 +20,8 @@ motor LB(PORT5, ratio6_1, true); //Left Back Motor
 motor LF(PORT1, ratio6_1, true); //Left Front Motor
 motor RB(PORT6, ratio6_1, false); //Right Back Motor
 motor RF(PORT2, ratio6_1, false); //Right Front Motor
-motor LM(PORT3, ratio6_1, true); //Left Middle Motor
-motor RM(PORT4, ratio6_1, false); //Right Middle Motor
+LM(PORT3,ratio6_1, true);
+RM(PORT4,ratio6_1 false);
 motor_group leftDrive(LF, LB, LM);
 motor_group rightDrive(RF, RB,RM);
 
